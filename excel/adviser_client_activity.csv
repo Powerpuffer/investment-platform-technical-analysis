@@ -1,0 +1,16 @@
+adviser_name,client_id,client_name,account_id,balance,last_transaction_date,account_status
+Sipho Advisors,1,Thabo Mokoena,1,150000.0,2025-12-05,Active
+Sipho Advisors,14,Alicia Jacobs,14,50000.0,,Dormant
+Sipho Advisors,2,Ayesha Khan,2,85000.0,2024-02-10,Inactive
+Sipho Advisors,3,John Smith,3,220000.0,2022-01-10,Inactive
+Sipho Advisors,6,Lerato Pitso,6,95000.0,2022-06-15,Inactive
+Sipho Advisors,7,Michael Brown,7,300000.0,2021-09-10,Inactive
+Sipho Advisors,10,Fatima Hassan,10,40000.0,2022-11-25,Inactive
+Sipho Advisors,12,Ruth Meyer,12,65000.0,2023-02-01,Inactive
+Ubuntu Wealth,4,Nomsa Dlamini,4,120000.0,2025-01-20,Inactive
+Ubuntu Wealth,5,Peter Naidoo,5,60000.0,2022-08-15,Inactive
+Ubuntu Wealth,8,Zanele Nkosi,8,70000.0,2024-09-05,Inactive
+Ubuntu Wealth,9,David Van Wyk,9,110000.0,2025-01-12,Inactive
+Ubuntu Wealth,11,Kabelo Mabaso,11,180000.0,2021-10-01,Inactive
+Ubuntu Wealth,13,Tshepo Molefe,13,125000.0,2024-12-15,Inactive
+Ubuntu Wealth,15,Sibusiso Zulu,15,210000.0,2020-09-01,Inactive
